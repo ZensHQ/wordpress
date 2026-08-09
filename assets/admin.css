@@ -1,0 +1,218 @@
+.zens-ai-settings {
+	--zens-ai-primary-fallback: #c94f20;
+	--zens-ai-primary: oklch(0.553 0.195 38.402);
+	--zens-ai-ink: #1d2327;
+	--zens-ai-muted: #646970;
+	--zens-ai-border: #dcdcde;
+	max-width: 1120px;
+}
+
+.zens-ai-settings__header {
+	align-items: flex-end;
+	border-top: 4px solid var(--zens-ai-primary-fallback);
+	border-top-color: var(--zens-ai-primary);
+	display: flex;
+	justify-content: space-between;
+	margin: 24px 0 0;
+	padding: 26px 2px 22px;
+}
+
+.zens-ai-settings__eyebrow {
+	color: var(--zens-ai-primary-fallback);
+	color: var(--zens-ai-primary);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	margin: 0 0 7px;
+	text-transform: uppercase;
+}
+
+.zens-ai-settings__header h1 {
+	color: var(--zens-ai-ink);
+	font-size: clamp(32px, 5vw, 50px);
+	font-weight: 500;
+	letter-spacing: -0.04em;
+	line-height: 0.96;
+	margin: 0;
+	padding: 0;
+}
+
+.zens-ai-settings__lede {
+	color: var(--zens-ai-muted);
+	font-size: 15px;
+	margin: 12px 0 0;
+	max-width: 590px;
+}
+
+.zens-ai-settings__status {
+	align-items: center;
+	color: var(--zens-ai-muted);
+	display: flex;
+	font-weight: 600;
+	gap: 8px;
+	margin: 0 0 4px 32px;
+	white-space: nowrap;
+}
+
+.zens-ai-settings__status span {
+	background: #a7aaad;
+	border-radius: 50%;
+	height: 8px;
+	width: 8px;
+}
+
+.zens-ai-settings__status.is-active span {
+	background: #168443;
+	box-shadow: 0 0 0 3px #d7f0df;
+}
+
+.zens-ai-settings__layout {
+	align-items: start;
+	display: grid;
+	gap: clamp(32px, 6vw, 72px);
+	grid-template-columns: minmax(0, 760px) minmax(220px, 1fr);
+}
+
+.zens-ai-settings__form {
+	background: #fff;
+	border: 1px solid var(--zens-ai-border);
+	padding: clamp(22px, 4vw, 38px);
+}
+
+.zens-ai-settings__form h2 {
+	border-top: 1px solid var(--zens-ai-border);
+	color: var(--zens-ai-ink);
+	font-size: 20px;
+	letter-spacing: -0.015em;
+	margin: 34px 0 0;
+	padding-top: 30px;
+}
+
+.zens-ai-settings__form h2:first-of-type {
+	border-top: 0;
+	margin-top: 0;
+	padding-top: 0;
+}
+
+.zens-ai-settings__form .form-table {
+	margin: 8px 0 10px;
+}
+
+.zens-ai-settings__form .form-table th {
+	color: var(--zens-ai-ink);
+	padding-left: 0;
+	width: 165px;
+}
+
+.zens-ai-settings__form .form-table td {
+	padding-right: 0;
+}
+
+.zens-ai-settings__form input[type="checkbox"] {
+	border-color: #8c8f94;
+}
+
+.zens-ai-settings__form .button-primary {
+	background: var(--zens-ai-primary-fallback);
+	background: var(--zens-ai-primary);
+	border-color: var(--zens-ai-primary-fallback);
+	border-color: var(--zens-ai-primary);
+}
+
+.zens-ai-settings__form .button-primary:focus,
+.zens-ai-settings__form .button-primary:hover {
+	background: #a83d16;
+	border-color: #a83d16;
+}
+
+.zens-ai-settings__code-help {
+	border-left: 3px solid var(--zens-ai-primary-fallback);
+	border-left-color: var(--zens-ai-primary);
+	margin-top: 14px;
+	padding: 1px 0 2px 14px;
+}
+
+.zens-ai-settings__code-help p {
+	margin: 0 0 8px;
+}
+
+.zens-ai-settings__code-help code {
+	display: inline-block;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+	padding: 5px 8px;
+}
+
+.zens-ai-settings__aside {
+	border-left: 1px solid var(--zens-ai-border);
+	margin-top: 12px;
+	padding-left: 24px;
+}
+
+.zens-ai-settings__aside h2 {
+	color: var(--zens-ai-ink);
+	font-size: 16px;
+	margin: 0 0 15px;
+}
+
+.zens-ai-settings__aside ol {
+	color: var(--zens-ai-muted);
+	margin: 0 0 28px 19px;
+}
+
+.zens-ai-settings__aside li {
+	margin-bottom: 10px;
+	padding-left: 3px;
+}
+
+.zens-ai-settings__secret {
+	border-top: 1px solid var(--zens-ai-border);
+	padding-top: 20px;
+}
+
+.zens-ai-settings__label {
+	color: var(--zens-ai-ink);
+	font-weight: 600;
+	margin-bottom: 5px;
+}
+
+.zens-ai-settings__secret p:last-child,
+.zens-ai-settings__links {
+	color: var(--zens-ai-muted);
+	margin-top: 0;
+}
+
+.zens-ai-settings__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 7px;
+	margin-top: 24px;
+}
+
+@media screen and (max-width: 900px) {
+	.zens-ai-settings__layout {
+		grid-template-columns: 1fr;
+	}
+
+	.zens-ai-settings__aside {
+		border-left: 0;
+		border-top: 1px solid var(--zens-ai-border);
+		margin-top: 0;
+		padding: 24px 0 0;
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.zens-ai-settings__header {
+		align-items: flex-start;
+		display: block;
+	}
+
+	.zens-ai-settings__status {
+		margin: 20px 0 0;
+	}
+
+	.zens-ai-settings__form {
+		padding: 20px;
+	}
+}

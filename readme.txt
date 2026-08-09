@@ -97,6 +97,10 @@ WordPress includes suggested Zens AI wording under **Settings → Privacy → Po
 
 Yes. Use the `zens_ai_customer_support_should_load` filter to disable the widget on selected requests. The `zens_ai_customer_support_identity_profile` filter can adjust the signed profile before its final identifier is signed.
 
+== Development ==
+
+Source code and issue tracking are available at https://github.com/ZensHQ/wordpress.
+
 == Changelog ==
 
 = 1.0.0 =

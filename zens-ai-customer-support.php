@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: Zens AI Customer Support
+ * Plugin URI: https://github.com/ZensHQ/wordpress
  * Description: Add the Zens AI customer support widget to WordPress with privacy-first controls and optional signed user identity.
  * Version: 1.0.0
  * Requires at least: 6.3
